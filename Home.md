@@ -6,7 +6,6 @@ MC policy evaluation
 policy to be evaluated: e.g. 
 
 `_# policy for player_`
-
 `_policyPlayer = np.zeros(22)_`
 `_for i in range(12, 19):_`
     `_policyPlayer[i] = ACTION_HIT_`

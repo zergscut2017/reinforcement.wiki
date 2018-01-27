@@ -3,17 +3,6 @@ MC policy evaluation
 
 ![](http://incompleteideas.net/book/ebook/pseudotmp3.png)
 
-policy to be evaluated: e.g. 
-
-`_# policy for player_`
-`_policyPlayer = np.zeros(22)_`
-`_for i in range(12, 19):_`
-    `_policyPlayer[i] = ACTION_HIT_`
-`_policyPlayer[20] = ACTION_STAND_`
-`_policyPlayer[21] = ACTION_STAND_`
-`_# function form of target policy of player_`
-`_def targetPolicyPlayer(usableAcePlayer, playerSum, dealerCard):_`
-    `_return policyPlayer[playerSum]_`
-
+policy to be evaluated: e.g. 1 blackjack player should take action hit when its cards on hand sums less than 20 and take action stand when its cards on hand sums is 20 or 21
 
 ![](http://incompleteideas.net/book/ebook/pseudotmp8.png)
